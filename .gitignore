@@ -58,3 +58,22 @@ Desktop.ini
 
 # Large data files (optional)
 # data/raw_trades/*.csv
+# github-backup ignores
+node_modules/
+.venv/
+.next/
+target/
+.build/
+.netlify/
+.turbo/
+.firebase/
+xcuserdata/
+*.xcuserstate
+*.pem
+.env.*
+!.env.example
+!.env.local.example
+GoogleService-Info*.plist
+google-services.json
+*.sqlite
+*.db
